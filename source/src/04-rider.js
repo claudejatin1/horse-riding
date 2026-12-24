@@ -79,7 +79,7 @@ class Rider {
     }
   }
   updateReins(h) {
-    const p = this.reinGeo.attributes.position, n = this.rn, held = this.m > .5, a = v3(), b = v3(), nk = v3(0, .23, .12).applyMatrix4(h.b.neck1.matrixWorld);
+    this.reins.visible = !h.breed.noRein && this.group.visible; const p = this.reinGeo.attributes.position, n = this.rn, held = this.m > .5, a = v3(), b = v3(), nk = v3(0, .23, .12).applyMatrix4(h.b.neck1.matrixWorld);
     for (let k = 0; k < 2; k++) { h.bit[k].getWorldPosition(a); if (held) this.b[k ? 'ha_R' : 'ha_L'].localToWorld(b.set(0, -.045, .03)); else { b.copy(nk); b.x += Math.cos(h.yaw) * (k ? -.02 : .02); } const sag = (held ? .05 : .16) * (1 - .5 * clamp(Math.abs(h.speed) / 6)), ox = (k ? -1 : 1) * (held ? .02 : .13), cx = Math.cos(h.yaw), sz = -Math.sin(h.yaw);
       for (let i = 0; i < n; i++) { const t = i / (n - 1), s4 = 4 * t * (1 - t), x = lerp(a.x, b.x, t) + ox * s4 * cx, y = lerp(a.y, b.y, t) - s4 * sag, z = lerp(a.z, b.z, t) + ox * s4 * sz, o = (k * n + i) * 4; p.setXYZ(o, x, y + .008, z); p.setXYZ(o + 1, x + cx * .003, y, z + sz * .003); p.setXYZ(o + 2, x, y - .008, z); p.setXYZ(o + 3, x - cx * .003, y, z - sz * .003); } }
     p.needsUpdate = true;

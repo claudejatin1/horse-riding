@@ -88,3 +88,5 @@ body.touch #hint{bottom:auto;top:92px;font-size:14px}body.touch #toast{width:min
 @media(max-width:520px){.lobby{grid-template-columns:1fr}#qr{width:150px;height:150px}}
 @media(max-height:520px){#board{left:188px;top:10px}#acts{top:10px;right:124px;grid-auto-flow:column}#side h1{font-size:34px}#nav{grid-template-columns:1fr 1fr}#side{width:min(520px,100%)}#menu.sub #side{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition-duration:.01s!important;animation-duration:.01s!important}}
+
+#zoo .card:first-child{grid-column:1/-1}
