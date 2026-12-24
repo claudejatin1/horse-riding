@@ -17,6 +17,10 @@ A 3D open-world horse riding game that runs in the browser, built with Three.js.
 
 Touch controls appear on phones.
 
+## Animals
+
+Choose **Select Animal** to ride a horse (8 breeds), zebra, camel, elephant, tiger, lion, giraffe, bull or stag. Each has its own body, coats, call, speed, stamina and jump. Other riders see the animal you picked. In the gate race every animal has the same speed.
+
 ## Riding together
 
 Up to 6 people ride together, each on their own device. One chooses **Ride Together** and creates a ride, the others scan its QR code or type the 5-character code. The host picks the game (gate race, horseshoe hunt or free ride), the place, season and weather, and starts it.
