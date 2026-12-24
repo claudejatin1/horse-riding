@@ -6,6 +6,9 @@ const html = `<!DOCTYPE html>
 <title>Long Rein</title>
 <meta name="description" content="Long Rein is a 3D open-world horse riding game that runs in the browser. You ride, jump, feed and brush a detailed horse across five landscapes: countryside, forest, snowy mountains, desert and tropical beach. It has four seasons, changing weather, a day and night cycle and several cameras. Also known as a horse simulator or equestrian game.">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Marcellus&display=swap">
 <style>

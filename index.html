@@ -5,6 +5,9 @@
 <title>Long Rein</title>
 <meta name="description" content="Long Rein is a 3D open-world horse riding game that runs in the browser. You ride, jump, feed and brush a detailed horse across five landscapes: countryside, forest, snowy mountains, desert and tropical beach. It has four seasons, changing weather, a day and night cycle and several cameras. Also known as a horse simulator or equestrian game.">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Marcellus&display=swap">
 <style>
@@ -135,7 +138,7 @@ body.touch #hint{bottom:auto;top:92px;font-size:14px}body.touch #toast{width:min
 <symbol id="i-storm" viewBox="0 0 24 24"><path d="M7 14h2M15 14h2a3.6 3.6 0 0 0 .5-7A5.6 5.6 0 0 0 6.6 7.6 3.3 3.3 0 0 0 7 14M13 10l-3 5h4l-3 6"/></symbol><symbol id="i-fog" viewBox="0 0 24 24"><path d="M4 8h12M8 12h12M3 16h11M17 16h3M19 8h1"/></symbol>
 <symbol id="i-snow" viewBox="0 0 24 24"><path d="M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9M9.5 4.5L12 7l2.5-2.5M9.5 19.5L12 17l2.5 2.5"/></symbol><symbol id="i-bliz" viewBox="0 0 24 24"><path d="M7 13h10a3.6 3.6 0 0 0 .5-7A5.6 5.6 0 0 0 6.6 6.6 3.3 3.3 0 0 0 7 13zM7 17h.01M11 17h.01M15 17h.01M9 20.5h.01M13 20.5h.01M17 20.5h.01"/></symbol>
 <symbol id="i-wind" viewBox="0 0 24 24"><path d="M3 9h11a2.7 2.7 0 1 0-2.6-3.4M3 13h15a2.7 2.7 0 1 1-2.6 3.4M3 17h8a2 2 0 1 1-1.9 2.6"/></symbol><symbol id="i-flower" viewBox="0 0 24 24"><path d="M12 9.5a2.5 2.5 0 1 0 .01 0M12 9.5C9 7 10 3 12 3s3 4 0 6.500M14.500 12c2.500-3 6.500-2 6.500 0s-4 3-6.500 0M12 14.500c3 2.500 2 6.500 0 6.500s-3-4 0-6.500M9.500 12c-2.500 3-6.500 2-6.500 0s4-3 6.500 0"/></symbol>
-<symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></symbol><symbol id="i-cam" viewBox="0 0 24 24"><path d="M3 7h11v10H3zM14 10.500l7-3.500v10l-7-3.500"/></symbol><symbol id="i-free" viewBox="0 0 24 24"><path d="M12 3v18M3 12h18M9 5.500L12 3l3 2.500M9 18.500L12 21l3-2.500M5.500 9L3 12l2.500 3M18.500 9l2.500 3-2.500 3"/></symbol>
+<symbol id="i-full" viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></symbol><symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></symbol><symbol id="i-cam" viewBox="0 0 24 24"><path d="M3 7h11v10H3zM14 10.500l7-3.500v10l-7-3.500"/></symbol><symbol id="i-free" viewBox="0 0 24 24"><path d="M12 3v18M3 12h18M9 5.500L12 3l3 2.500M9 18.500L12 21l3-2.500M5.500 9L3 12l2.500 3M18.500 9l2.500 3-2.500 3"/></symbol>
 <symbol id="i-carrot" viewBox="0 0 24 24"><path d="M13 7.500C9 8 6 12 3.500 20.500 12 18 16 15 16.500 11zM14.500 9.500C15 6 17 4 20 4c0 3-2 5-5.500 5.500M9 13l2 1.500"/></symbol><symbol id="i-brush" viewBox="0 0 24 24"><path d="M3 9.500C3 7 7 6 12 6s9 1 9 3.500V12H3zM5 12v5M8.500 12v5M12 12v5M15.500 12v5M19 12v5"/></symbol>
 <symbol id="i-people" viewBox="0 0 24 24"><path d="M9 5a3 3 0 1 0 .01 0M3 19c0-4 2.500-6 6-6s6 2 6 6M16 5.500a2.600 2.600 0 0 1 0 5M17.500 13.500c2.300.700 3.500 2.600 3.500 5.500"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M12 3l7 17-7-4-7 4z" fill="currentColor"/></symbol><symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20S4 15 4 9.200A4.200 4.200 0 0 1 12 7a4.200 4.200 0 0 1 8 2.200C20 15 12 20 12 20z"/></symbol><symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 3L5 14h6l-1 7 8-11h-6z"/></symbol><symbol id="i-auto" viewBox="0 0 24 24"><path d="M5 9a7.500 7.500 0 0 1 13-2M19 15a7.500 7.500 0 0 1-13 2M18.500 3v4.500H14M5.500 21v-4.500H10"/></symbol>
 </defs></svg>
@@ -1447,6 +1450,47 @@ class Sound {
     this.t.b = (this.t.b ?? 2) - dt; if (this.t.b < 0) { const n = s.night > .5; this.t.b = n ? .5 + Math.random() * 1.2 : 1 + Math.random() * 4; if (s.rain < .3 && s.snow < .3) { if (n) { if (s.bird !== 'none' && s.season !== 'winter') this.cricket(); if (Math.random() < .035) this.owl(); } else if (s.bird === 'song' && s.season !== 'winter') this.bird(); else if (s.bird === 'song' && Math.random() < .2) this.bird(); else if (s.bird === 'gull' && Math.random() < .45) this.gull(); else if (s.bird === 'hawk' && Math.random() < .12) this.hawk(); } } }
 }
 
+/**
+ * Full screen. Esc leaves full screen as well as pausing, so the choice is remembered:
+ * leaving in the middle of play pauses the game, and Resume fills the screen again.
+ */
+const Full = {
+  root: document.documentElement, want: false, auto: true, out: false, left: -1e4, hint: 0, o: {},
+  get on() { return !!(document.fullscreenElement || document.webkitFullscreenElement); },
+  get can() { return !!((document.fullscreenEnabled || document.webkitFullscreenEnabled) && (this.root.requestFullscreen || this.root.webkitRequestFullscreen)); },
+  /** iPhones have no full screen for pages, but a game opened from the Home Screen has no browser bars. */
+  get shown() { return this.can || (/iPhone|iPod/.test(navigator.userAgent) && !navigator.standalone); },
+  get label() { return this.hint ? 'Tap Share, then Add to Home Screen' : this.on ? 'Exit full screen' : this.want ? 'Stay out of full screen' : 'Full screen'; },
+  /** Options: playing() and pause() for the game, touch() for phones, landscape to turn the screen, keys to capture. */
+  init(o) {
+    this.o = o; const changed = () => this.changed();
+    for (const t of ['fullscreenchange', 'webkitfullscreenchange']) document.addEventListener(t, changed);
+    document.addEventListener('pointerlockchange', () => { if (!document.pointerLockElement) this.left = performance.now(); });
+    addEventListener('keydown', e => { if (e.key === 'Escape' && o.playing()) this.left = performance.now(); }, true); this.refresh();
+  },
+  enter() {
+    const was = this.want, no = () => { this.want = was; this.refresh(); }; this.want = true;
+    try {
+      const p = (this.root.requestFullscreen || this.root.webkitRequestFullscreen).call(this.root, { navigationUI: 'hide' });
+      if (p && p.then) p.then(() => { const s = screen.orientation, k = navigator.keyboard; if (this.o.landscape && this.o.touch() && s && s.lock) s.lock('landscape').catch(() => { }); if (this.o.keys && k && k.lock) k.lock(this.o.keys).catch(() => { }); }).catch(no);
+    } catch (e) { no(); /* the browser said no, play in the page */ }
+  },
+  toggle() {
+    if (!this.can) { clearTimeout(this.hint); this.hint = setTimeout(() => { this.hint = 0; this.refresh(); }, 7000); }
+    else if (this.on) { this.want = false; this.out = true; (document.exitFullscreen || document.webkitExitFullscreen).call(document); }
+    else if (this.want) this.want = false; else { this.enter(); return; }
+    this.refresh();
+  },
+  /** Call when play starts or resumes. Phones go full screen the first time without being asked. */
+  resume() { if (this.can && !this.on && (this.want || (this.auto && this.o.touch()))) this.enter(); },
+  changed() {
+    this.auto = false; if (this.on) this.want = true;
+    else if (!this.out) { if (this.o.playing()) { this.left = performance.now(); this.o.pause(); } else if (!document.pointerLockElement && performance.now() - this.left > 3000) this.want = false; }
+    this.out = false; this.refresh();
+  },
+  refresh() { for (const b of document.querySelectorAll('[data-full]')) { b.style.display = this.shown ? '' : 'none'; b.textContent = this.label; } }
+};
+
 // ============================================================================
 //  GAME: riding physics, cameras, care, saving and the main loop
 // ============================================================================
@@ -1919,10 +1963,10 @@ const _k = new THREE.Color(); function drawMini() { const m = $('map'), g = m.ge
 const ic = n => `<svg class="i"><use href="#i-${n}"/></svg>`, cap = s => s[0].toUpperCase() + s.slice(1); let NAV = [];
 const PIC = { country: ['#8fc3e8', '#d9ecf5', '#7da85a', '#5d8a3c', '#3f6b2a'], forest: ['#a9c9b4', '#dfead0', '#4f7a48', '#2f5a34', '#1c3d25'], snow: ['#8fb2d6', '#e3edf6', '#cddbe9', '#f3f7fb', '#dfe9f2'], desert: ['#f0b878', '#fbe3b8', '#c9764a', '#dfa45f', '#eebf7c'], beach: ['#6fc3ea', '#d3f1f6', '#2f9cc0', '#46b8b4', '#f1dcae'] };
 const pic = k => { const [a, b, c, d, e] = PIC[k], tr = { country: '<g fill="#2f5a24"><circle cx="205" cy="45" r="10"/><circle cx="217" cy="49" r="8"/><circle cx="60" cy="56" r="7"/></g>', forest: Array.from({ length: 13 }, (_, i) => `<path d="M${i * 22 - 4} 88l12-${46 + i * 17 % 26} 12 ${46 + i * 17 % 26}z" fill="${i % 2 ? '#1c3d25' : '#27502f'}"/>`).join(''), snow: '<path d="M60 58L112 8l22 24 18-14 50 44z" fill="#fff"/><path d="M112 8l10 26-14 24-48 0z" fill="#b9cde0"/>', desert: '<path d="M170 60V34h40v26z" fill="#b5623c"/><path d="M52 70v-22m0 9h-7v-6m7 9h7v-8" stroke="#4f6e3a" stroke-width="4" fill="none"/>', beach: '<path d="M205 78q2-26 12-42" stroke="#7a5a38" stroke-width="4" fill="none"/><path d="M217 36q-18-8-26 6 12-4 26-6 16-12 28-2-12 0-28 2 2 10-6 20 0-12 6-20 12 4 16 16-8-10-16-16" fill="#2f7a3a"/>' }[k]; return `<svg class="pic" viewBox="0 0 270 86" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="g${k}" x2="0" y2="1"><stop stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs><rect width="270" height="86" fill="url(#g${k})"/>${k === 'snow' ? tr : ''}<path d="M0 52q50-22 110-6t160-10v50H0z" fill="${c}"/><path d="M0 64q70-18 140-4t130-8v36H0z" fill="${d}"/>${k !== 'snow' ? tr : ''}<path d="M0 78q80-14 150-4t120-4v18H0z" fill="${e}"/></svg>`; };
-function refreshNav() { NAV = [['go', G.played ? 'Resume' : 'Play Game', 'play', '', () => G.played ? resume() : play()], ['cont', 'Continue', 'cont', store.get()?.ride ? 'last ride' : 'new ride', continueRide], ['horse', 'Select Horse', 'horse', BREEDS[G.breed].name, () => panel('horse')], ['env', 'Select Environment', 'map', '', () => panel('env')], ['ride', 'Ride Together', 'people', 'same Wi-Fi', () => panel('ride')], ['season', 'Select Season', 'leaf', cap(G.season), () => panel('season')], ['weather', 'Select Weather', 'cloud', G.auto ? 'Dynamic' : WEATHER[G.weather].name, () => panel('weather')], ['settings', 'Settings', 'gear', '', () => panel('settings')], ['keys', 'Controls', 'key', '', () => panel('keys')], ['restart', 'Restart', 'redo', '', restart]]; if (inRide()) NAV = [...(inMatch() && NET.m.phase === 'play' ? [['go', 'Back to the ride', 'play', '', resume]] : []), ['ride', inMatch() ? 'Your ride' : 'Ride lobby', 'people', NET.code, () => panel('ride')], ...NAV.filter(q => ['horse', 'settings', 'keys'].includes(q[0])), ['leave', 'Leave the ride', 'x', '', () => leaveRoom()]]; const n = $('nav'); n.innerHTML = NAV.map(([k, t, i, s]) => `<button id="n-${k}" class="${k === 'go' ? 'go' : ''} ${G.panel === k ? 'sel' : ''}">${ic(i)}<span>${t}</span>${s ? `<small>${s}</small>` : ''}</button>`).join(''); NAV.forEach(([k, , , , f]) => $('n-' + k).addEventListener('click', () => { snd.start(); snd.click(); f(); })); $('sub').textContent = MAPS[G.map].name + ', ' + G.season; }
-function buildMenu() { refreshNav(); }
+function refreshNav() { NAV = [['go', G.played ? 'Resume' : 'Play Game', 'play', '', () => G.played ? resume() : play()], ['cont', 'Continue', 'cont', store.get()?.ride ? 'last ride' : 'new ride', continueRide], ['horse', 'Select Horse', 'horse', BREEDS[G.breed].name, () => panel('horse')], ['env', 'Select Environment', 'map', '', () => panel('env')], ['ride', 'Ride Together', 'people', 'same Wi-Fi', () => panel('ride')], ['season', 'Select Season', 'leaf', cap(G.season), () => panel('season')], ['weather', 'Select Weather', 'cloud', G.auto ? 'Dynamic' : WEATHER[G.weather].name, () => panel('weather')], ['settings', 'Settings', 'gear', '', () => panel('settings')], ['keys', 'Controls', 'key', '', () => panel('keys')], ...(Full.shown ? [['full', Full.label, 'full', '', () => Full.toggle()]] : []), ['restart', 'Restart', 'redo', '', restart]]; if (inRide()) NAV = [...(inMatch() && NET.m.phase === 'play' ? [['go', 'Back to the ride', 'play', '', resume]] : []), ['ride', inMatch() ? 'Your ride' : 'Ride lobby', 'people', NET.code, () => panel('ride')], ...NAV.filter(q => ['horse', 'settings', 'keys', 'full'].includes(q[0])), ['leave', 'Leave the ride', 'x', '', () => leaveRoom()]]; const n = $('nav'); n.innerHTML = NAV.map(([k, t, i, s]) => `<button id="n-${k}" class="${k === 'go' ? 'go' : ''} ${G.panel === k ? 'sel' : ''}">${ic(i)}<span ${k === 'full' ? 'data-full' : ''}>${t}</span>${s ? `<small>${s}</small>` : ''}</button>`).join(''); NAV.forEach(([k, , , , f]) => $('n-' + k).addEventListener('click', () => { snd.start(); snd.click(); f(); })); $('sub').textContent = MAPS[G.map].name + ', ' + G.season; }
+function buildMenu() { Full.init({ playing: () => G.state === 'play', pause: () => openMenu(true), touch: () => isTouch }); refreshNav(); }
 function openMenu(pause) { G.state = pause ? 'pause' : 'menu'; for (const k in KEY) KEY[k] = false; IN.f = IN.t = 0; IN.gallop = false; TOUCH.gal = false; $('menu').classList.add('on'); $('hud').classList.remove('on'); $('touch').classList.remove('on'); $('bars').classList.remove('on'); closePanel(); camS.init = false; refreshNav(); if (pause) save(); if (!isTouch) setTimeout(() => $('n-go')?.focus({ preventScroll: true }), 60); }
-function resume() { G.state = 'play'; G.played = true; closePanel(); $('menu').classList.remove('on'); $('hud').classList.toggle('on', G.set.hud); $('touch').classList.add('on'); $('bars').classList.toggle('on', G.cam === 'cinematic'); camS.init = false; $('view').focus({ preventScroll: true }); snd.start(); last = performance.now(); updateHud(); save(); }
+function resume() { G.state = 'play'; G.played = true; closePanel(); $('menu').classList.remove('on'); $('hud').classList.toggle('on', G.set.hud); $('touch').classList.add('on'); $('bars').classList.toggle('on', G.cam === 'cinematic'); camS.init = false; $('view').focus({ preventScroll: true }); snd.start(); last = performance.now(); updateHud(); save(); Full.resume(); }
 function play() { G.st = { stamina: 1, fed: .8, clean: .85, bond: G.st.bond || .3 }; G.dist = 0; spawn(); resume(); toast(MAPS[G.map].name, 'Ten golden horseshoes are hidden along the trails'); setTimeout(() => { horse.neighT = 1.6; snd.neigh(.8); }, 700); }
 async function continueRide() { const s = store.get(); if (!s?.ride) { play(); return; } if (G.played && s.rideMap === G.map) { resume(); return; } if (G.busy) return; if (s.rideMap && s.rideMap !== G.map && MAPS[s.rideMap]) await change(s.rideMap, G.season, G.weather); Object.assign(G.st, s.st || {}); G.shoes = s.shoes || {}; world.shoes.forEach((q, i) => { q.got = !!G.shoes[G.map]?.includes(i); q.m.visible = !q.got; }); G.jumps = s.jumps || 0; G.dist = s.dist || 0; spawn(s.ride); resume(); toast('Welcome back', MAPS[G.map].name); }
 function restart() { G.shoes && (G.shoes[G.map] = []); world.shoes.forEach(q => { q.got = false; q.m.visible = true; }); G.jumps = 0; G.st.bond = .3; G.cam = 'third'; G.time = env.time = 9.6; endAct(); play(); toast('Fresh start', 'Everything on this map has been reset'); }
