@@ -15,7 +15,7 @@ ${r('style.css')}</style>
 <body>
 ${r('body.html')}
 <script>addEventListener('error',e=>{if(!window.__ready&&e.target?.tagName==='SCRIPT')document.getElementById('msg').textContent='The 3D library could not be downloaded. Check your internet connection and reload.'},true)</script>
-<script>${fs.readFileSync('vendor/trystero.js', 'utf8')}</script>
+<script>${fs.readFileSync('vendor/qrcode.js', 'utf8')}</script>
 <script type="module">
 ${js}
 </script>

@@ -19,8 +19,10 @@ Touch controls appear on phones.
 
 ## Riding together
 
-Open the menu, choose **Ride Together**, and tap **Ride with people on this Wi-Fi**. Everyone on the same network who does this lands in the same world (up to 8 riders). A five-character ride code works too, including for friends elsewhere.
+Up to 6 people ride together, each on their own device. One chooses **Ride Together** and creates a ride, the others scan its QR code or type the 5-character code. The host picks the game (gate race, horseshoe hunt or free ride), the place, season and weather, and starts it.
 
-Browsers connect directly to each other over WebRTC, using [Trystero](https://github.com/dmotz/trystero). Public STUN servers and public Nostr relays are used only to introduce them, so an internet connection is needed.
+- Players need the hosted page and internet to meet. Public MQTT brokers introduce the devices, with every message encrypted by a key made from the ride code. After that the devices link directly with WebRTC.
+- If a router blocks direct links (common on guest Wi-Fi), the ride goes through those brokers instead, at a lower update rate.
+- `source/src/11-link.js` holds the connection and comes from [Thunderwake](https://github.com/claudejatin1/thor). `source/src/12-net.js` holds the rooms, matches and other riders. `source/test/net.mjs` plays three browsers together.
 
-`index.html` is the whole game. To change it, edit the files in `source/src` (`source/vendor` holds the bundled Trystero library), run `node build.mjs` inside `source`, and copy `source/dist/horse-riding-game.html` over `index.html`.
+`index.html` is the whole game. To change it, edit the files in `source/src` (`source/vendor` holds the bundled QR code library), run `node build.mjs` inside `source`, and copy `source/dist/horse-riding-game.html` over `index.html`.
