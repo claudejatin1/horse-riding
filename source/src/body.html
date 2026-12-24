@@ -1,12 +1,13 @@
 <canvas id="view" tabindex="0" aria-label="3D view of the horse and landscape"></canvas>
 <div id="bars"></div>
 <section id="hud" aria-live="off">
+  <div id="tags"></div>
   <div id="stat" class="glass"><div class="g"><span id="gait">Standing</span><span id="kmh">0 km/h</span></div>
     <div class="bar st" id="bSt" title="Stamina"><svg class="i"><use href="#i-bolt"/></svg><div><i></i></div></div>
     <div class="bar" id="bFd" title="Fed"><svg class="i"><use href="#i-carrot"/></svg><div><i></i></div></div>
     <div class="bar" id="bCl" title="Coat"><svg class="i"><use href="#i-brush"/></svg><div><i></i></div></div>
     <div class="bar" id="bBo" title="Bond"><svg class="i"><use href="#i-heart"/></svg><div><i></i></div></div></div>
-  <div id="mapw"><canvas id="map" width="316" height="316"></canvas><div id="place"></div></div>
+  <div id="mapw"><canvas id="map" width="316" height="316"></canvas><div id="place"></div><div id="riders" hidden></div></div>
   <div id="acts">
     <button class="glass" id="aPause" title="Pause (Esc)" aria-label="Pause"><svg class="i"><use href="#i-pause"/></svg></button>
     <button class="glass" id="aCam" title="Change camera (C)" aria-label="Change camera"><svg class="i"><use href="#i-cam"/></svg></button>
@@ -31,5 +32,5 @@
 <symbol id="i-wind" viewBox="0 0 24 24"><path d="M3 9h11a2.7 2.7 0 1 0-2.6-3.4M3 13h15a2.7 2.7 0 1 1-2.6 3.4M3 17h8a2 2 0 1 1-1.9 2.6"/></symbol><symbol id="i-flower" viewBox="0 0 24 24"><path d="M12 9.5a2.5 2.5 0 1 0 .01 0M12 9.5C9 7 10 3 12 3s3 4 0 6.500M14.500 12c2.500-3 6.500-2 6.500 0s-4 3-6.500 0M12 14.500c3 2.500 2 6.500 0 6.500s-3-4 0-6.500M9.500 12c-2.500 3-6.500 2-6.500 0s4-3 6.500 0"/></symbol>
 <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></symbol><symbol id="i-cam" viewBox="0 0 24 24"><path d="M3 7h11v10H3zM14 10.500l7-3.500v10l-7-3.500"/></symbol><symbol id="i-free" viewBox="0 0 24 24"><path d="M12 3v18M3 12h18M9 5.500L12 3l3 2.500M9 18.500L12 21l3-2.500M5.500 9L3 12l2.500 3M18.500 9l2.500 3-2.500 3"/></symbol>
 <symbol id="i-carrot" viewBox="0 0 24 24"><path d="M13 7.500C9 8 6 12 3.500 20.500 12 18 16 15 16.500 11zM14.500 9.500C15 6 17 4 20 4c0 3-2 5-5.500 5.500M9 13l2 1.500"/></symbol><symbol id="i-brush" viewBox="0 0 24 24"><path d="M3 9.500C3 7 7 6 12 6s9 1 9 3.500V12H3zM5 12v5M8.500 12v5M12 12v5M15.500 12v5M19 12v5"/></symbol>
-<symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20S4 15 4 9.200A4.200 4.200 0 0 1 12 7a4.200 4.200 0 0 1 8 2.200C20 15 12 20 12 20z"/></symbol><symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 3L5 14h6l-1 7 8-11h-6z"/></symbol><symbol id="i-auto" viewBox="0 0 24 24"><path d="M5 9a7.500 7.500 0 0 1 13-2M19 15a7.500 7.500 0 0 1-13 2M18.500 3v4.500H14M5.500 21v-4.500H10"/></symbol>
+<symbol id="i-people" viewBox="0 0 24 24"><path d="M9 5a3 3 0 1 0 .01 0M3 19c0-4 2.500-6 6-6s6 2 6 6M16 5.500a2.600 2.600 0 0 1 0 5M17.500 13.500c2.300.700 3.500 2.600 3.500 5.500"/></symbol><symbol id="i-wifi" viewBox="0 0 24 24"><path d="M3 9.500a13 13 0 0 1 18 0M6 13a8.500 8.500 0 0 1 12 0M9 16.300a4.200 4.200 0 0 1 6 0M12 19.500h.01"/></symbol><symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20S4 15 4 9.200A4.200 4.200 0 0 1 12 7a4.200 4.200 0 0 1 8 2.200C20 15 12 20 12 20z"/></symbol><symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 3L5 14h6l-1 7 8-11h-6z"/></symbol><symbol id="i-auto" viewBox="0 0 24 24"><path d="M5 9a7.500 7.500 0 0 1 13-2M19 15a7.500 7.500 0 0 1-13 2M18.500 3v4.500H14M5.500 21v-4.500H10"/></symbol>
 </defs></svg>
