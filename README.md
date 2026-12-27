@@ -17,6 +17,12 @@ A 3D open-world horse riding game that runs in the browser, built with Three.js.
 
 Touch controls appear on phones.
 
+## Install it
+
+On the [live page](https://claudejatin1.github.io/horse-riding/), choose **Install app** or **Add to Home screen** in the browser menu. On an iPhone use Share, then *Add to Home Screen*. The game gets its own icon, opens full screen and works offline. Riding together still needs a connection.
+
+`manifest.webmanifest`, `icons/` and `sw.js` make this work. `sw.js` fetches new files whenever there is a connection, so it needs no change when the game is updated.
+
 ## Animals
 
 Choose **Select Animal** to ride a horse (8 breeds), zebra, camel, elephant, tiger, lion, giraffe, bull or stag. Each has its own body, coats, call, speed, stamina and jump. Other riders see the animal you picked. In the gate race every animal has the same speed.

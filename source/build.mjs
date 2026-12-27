@@ -9,6 +9,20 @@ const html = `<!DOCTYPE html>
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<meta name="theme-color" content="#141d1b">
+<meta name="apple-mobile-web-app-title" content="Long Rein">
+<script>
+// Lets the browser install the game and play it offline (sw.js). A double-clicked file has no web address, so it skips this.
+if ('serviceWorker' in navigator && location.protocol.startsWith('http')) addEventListener('load', async () => {
+  try {
+    await navigator.serviceWorker.register('sw.js');
+    (await navigator.serviceWorker.ready).active.postMessage({ files: performance.getEntriesByType('resource').map((r) => r.name) }); // the first visit loads these before sw.js is running
+  } catch { /* no storage here: the game still plays online */ }
+});
+</script>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Marcellus&display=swap">
 <style>

@@ -1,0 +1,16 @@
+{
+  "name": "Long Rein",
+  "short_name": "Long Rein",
+  "description": "Ride, jump, feed and brush a horse across five open landscapes.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "background_color": "#141d1b",
+  "theme_color": "#141d1b",
+  "categories": ["games"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
